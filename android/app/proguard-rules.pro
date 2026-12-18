@@ -19,3 +19,18 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# --- Aliapp ---
+# Capacitor encuentra los plugins por reflexión: no se pueden renombrar ni quitar.
+-keep @com.getcapacitor.annotation.CapacitorPlugin public class * {
+    @com.getcapacitor.PluginMethod public <methods>;
+    public <init>(...);
+}
+-keep public class * extends com.getcapacitor.Plugin { *; }
+-keep class com.getcapacitor.** { *; }
+-keep class com.capacitorjs.** { *; }
+-keepattributes *Annotation*, Signature, InnerClasses, EnclosingMethod
+# Puente JavaScript ↔ Android del WebView.
+-keepclassmembers class * {
+    @android.webkit.JavascriptInterface <methods>;
+}
