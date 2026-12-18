@@ -1,0 +1,6 @@
+node_modules
+dist
+dev-dist
+android
+package-lock.json
+supabase/.temp

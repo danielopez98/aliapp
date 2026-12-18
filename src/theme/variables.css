@@ -1,0 +1,129 @@
+/*
+ * Paleta cálida y romántica de Aliapp.
+ * Contrastes verificados para WCAG AA (texto normal ≥ 4.5:1).
+ *   Claro: primary #B5345F sobre #FFFFFF ≈ 6.0:1 · texto #3B2A2E sobre #FFF6F3 ≈ 13:1
+ *   Oscuro: primary #FF9BB9 sobre #1E1517 ≈ 9.4:1 · texto #F7E9EC sobre #1E1517 ≈ 15:1
+ */
+:root {
+  --ion-font-family:
+    'Nunito', 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  --ion-color-primary: #b5345f;
+  --ion-color-primary-rgb: 181, 52, 95;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #9f2e54;
+  --ion-color-primary-tint: #bc486f;
+
+  --ion-color-secondary: #a8492f;
+  --ion-color-secondary-rgb: 168, 73, 47;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #944029;
+  --ion-color-secondary-tint: #b15b44;
+
+  --ion-color-tertiary: #7a4a8c;
+  --ion-color-tertiary-rgb: 122, 74, 140;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+  --ion-color-tertiary-shade: #6b417b;
+  --ion-color-tertiary-tint: #875c98;
+
+  --ion-color-success: #2e7d4f;
+  --ion-color-success-rgb: 46, 125, 79;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #286e46;
+  --ion-color-success-tint: #438a61;
+
+  --ion-color-danger: #c0392b;
+  --ion-color-danger-rgb: 192, 57, 43;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #a93226;
+  --ion-color-danger-tint: #c64d40;
+
+  --ion-color-medium: #6e5d61;
+  --ion-color-medium-rgb: 110, 93, 97;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #615255;
+  --ion-color-medium-tint: #7d6d71;
+
+  --ion-background-color: #fff6f3;
+  --ion-background-color-rgb: 255, 246, 243;
+  --ion-text-color: #3b2a2e;
+  --ion-text-color-rgb: 59, 42, 46;
+  --ion-toolbar-background: #fff6f3;
+  --ion-tab-bar-background: #ffffff;
+  --ion-item-background: #ffffff;
+  --ion-card-background: #ffffff;
+
+  --app-card-bg: #ffffff;
+  --app-card-border: #f3dcd6;
+  --app-soft: #fde8e4;
+  --app-muted: #6e5d61;
+  --app-accent-gradient: linear-gradient(135deg, #f7c6c7 0%, #fbd9c4 100%);
+  --app-radius: 18px;
+  --app-shadow: 0 6px 24px rgba(181, 52, 95, 0.08);
+}
+
+:root.ion-palette-dark {
+  --ion-color-primary: #ff9bb9;
+  --ion-color-primary-rgb: 255, 155, 185;
+  --ion-color-primary-contrast: #3a0a1c;
+  --ion-color-primary-contrast-rgb: 58, 10, 28;
+  --ion-color-primary-shade: #e088a3;
+  --ion-color-primary-tint: #ffa5c0;
+
+  --ion-color-secondary: #ffb199;
+  --ion-color-secondary-rgb: 255, 177, 153;
+  --ion-color-secondary-contrast: #3a1408;
+  --ion-color-secondary-contrast-rgb: 58, 20, 8;
+  --ion-color-secondary-shade: #e09c87;
+  --ion-color-secondary-tint: #ffb9a3;
+
+  --ion-color-tertiary: #d7b3e6;
+  --ion-color-tertiary-rgb: 215, 179, 230;
+  --ion-color-tertiary-contrast: #2a1233;
+  --ion-color-tertiary-contrast-rgb: 42, 18, 51;
+  --ion-color-tertiary-shade: #bd9eca;
+  --ion-color-tertiary-tint: #dbbbe9;
+
+  --ion-color-danger: #ff8a7a;
+  --ion-color-danger-rgb: 255, 138, 122;
+  --ion-color-danger-contrast: #3a0b05;
+  --ion-color-danger-contrast-rgb: 58, 11, 5;
+  --ion-color-danger-shade: #e0796b;
+  --ion-color-danger-tint: #ff9687;
+
+  --ion-color-success: #7fd6a0;
+  --ion-color-success-rgb: 127, 214, 160;
+  --ion-color-success-contrast: #0b2a17;
+  --ion-color-success-contrast-rgb: 11, 42, 23;
+  --ion-color-success-shade: #70bc8d;
+  --ion-color-success-tint: #8cdaaa;
+
+  --ion-color-medium: #bfaeb2;
+  --ion-color-medium-rgb: 191, 174, 178;
+  --ion-color-medium-contrast: #1e1517;
+  --ion-color-medium-contrast-rgb: 30, 21, 23;
+  --ion-color-medium-shade: #a8999d;
+  --ion-color-medium-tint: #c5b6ba;
+
+  --ion-background-color: #1e1517;
+  --ion-background-color-rgb: 30, 21, 23;
+  --ion-text-color: #f7e9ec;
+  --ion-text-color-rgb: 247, 233, 236;
+  --ion-toolbar-background: #1e1517;
+  --ion-tab-bar-background: #261b1e;
+  --ion-item-background: #2a1f22;
+  --ion-card-background: #2a1f22;
+
+  --app-card-bg: #2a1f22;
+  --app-card-border: #3d2c31;
+  --app-soft: #3a262c;
+  --app-muted: #bfaeb2;
+  --app-accent-gradient: linear-gradient(135deg, #4a2633 0%, #4a2f26 100%);
+  --app-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+}

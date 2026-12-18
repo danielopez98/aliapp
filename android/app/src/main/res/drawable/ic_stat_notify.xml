@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono de notificación (monocromo, Android lo tiñe) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M32,54s-20,-12 -20,-26.5C12,19.9 17.7,14 24.8,14c3.2,0 5.7,1.2 7.2,3.5C33.5,15.2 36,14 39.2,14 46.3,14 52,19.9 52,27.5 52,42 32,54 32,54z" />
+</vector>

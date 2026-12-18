@@ -1,0 +1,35 @@
+# Dependencias y builds
+node_modules/
+dist/
+dev-dist/
+coverage/
+*.tsbuildinfo
+
+# Credenciales: NUNCA al repositorio
+.env
+.env.*
+!.env.example
+supabase/.env
+supabase/functions/.env
+*.keystore
+*.jks
+keystore.properties
+android/app/google-services.json
+
+# Supabase local
+supabase/.temp/
+supabase/.branches/
+
+# Android / IDE
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+# Cuenta de servicio de Firebase (secreto del servidor)
+*service-account*.json
+*firebase-adminsdk*.json
